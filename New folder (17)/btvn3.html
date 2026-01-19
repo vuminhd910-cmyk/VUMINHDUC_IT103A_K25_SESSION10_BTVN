@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Food Menu Flexbox</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      body {
+        background: #f4f4f4;
+        font-family: Arial, sans-serif;
+      }
+      .menu {
+        max-width: 900px;
+        margin: 80px auto;
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+      }
+      .food-item {
+        background: #fff;
+        width: 100%;
+        text-align: center;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      }
+      .food-item img {
+        width: 100%;
+        height: 150px;
+        object-fit: cover;
+        border-radius: 8px;
+      }
+      .food-item p {
+        margin-top: 10px;
+        font-weight: bold;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="menu">
+      <div class="food-item">
+        <img
+          src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+          alt=""
+        />
+        <p>Vegetable Salad</p>
+      </div>
+
+      <div class="food-item">
+        <img
+          src="https://images.unsplash.com/photo-1521389508051-d7ffb5dc8a40"
+          alt=""
+        />
+        <p>Pasta With Tomato<br />and Basil</p>
+      </div>
+
+      <div class="food-item">
+        <img src="./fruitsalad.webp" alt="" />
+        <p>Fruit Salad</p>
+      </div>
+
+      <div class="food-item">
+        <img src="./indianeggcurry.webp" alt="" />
+        <p>Indian Egg Curry</p>
+      </div>
+    </div>
+  </body>
+</html>

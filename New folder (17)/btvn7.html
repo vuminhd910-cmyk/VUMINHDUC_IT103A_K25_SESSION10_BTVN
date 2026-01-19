@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Đặt Bàn | Fine Dining</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: serif;
+        background: #f8f6f1;
+        color: #333;
+      }
+      .hero {
+        height: 420px;
+        background:
+          linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+          url("https://images.unsplash.com/photo-1550966871-3ed3cdb5ed0c")
+            center/cover no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .hero-content {
+        text-align: center;
+        color: #fff;
+      }
+
+      .hero h1 {
+        font-size: 36px;
+        margin-bottom: 10px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+      .gallery-section {
+        padding: 40px 20px;
+      }
+
+      .gallery {
+        max-width: 1000px;
+        margin: auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+      }
+
+      .gallery-item {
+        width: 200px;
+        background: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+        text-align: center;
+      }
+
+      .gallery-item img {
+        width: 100%;
+        height: 140px;
+        object-fit: cover;
+      }
+
+      .gallery-item span {
+        display: block;
+        padding: 8px;
+        font-size: 13px;
+      }
+      .reservation {
+        background: #8b0000;
+        color: #fff;
+        padding: 40px 20px;
+        text-align: center;
+      }
+
+      .reservation h2 {
+        margin-bottom: 20px;
+      }
+
+      .reservation-form {
+        max-width: 600px;
+        margin: auto;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 15px;
+        justify-content: center;
+      }
+
+      .reservation-form input {
+        width: 48%;
+        padding: 10px;
+        border-radius: 5px;
+        border: none;
+      }
+
+      .reservation-form button {
+        width: 100%;
+        padding: 12px;
+        background: #fff;
+        color: #8b0000;
+        border: none;
+        border-radius: 5px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+      .footer {
+        background: #1f1f1f;
+        color: #ccc;
+        text-align: center;
+        padding: 15px;
+        font-size: 13px;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <div class="hero-content">
+        <h1>Đặt Bàn Tại La Belle Époque</h1>
+        <p>
+          Trải nghiệm Fine Dining đẳng cấp trong không gian sang trọng và tinh
+          tế.
+        </p>
+      </div>
+    </section>
+    <section class="gallery-section">
+      <div class="gallery">
+        <div class="gallery-item">
+          <img src="./Overlay+Shadow.png" alt="" />
+        </div>
+        <div class="gallery-item">
+          <img src="./Overlay+Shadow (1).png" alt="" />
+        </div>
+        <div class="gallery-item">
+          <img src="./Overlay+Shadow (2).png" alt="" />
+        </div>
+        <div class="gallery-item">
+          <img src="./Overlay+Shadow (3).png" alt="" />
+        </div>
+        <div class="gallery-item">
+          <img src="./Overlay+Shadow (4).png" alt="" />
+        </div>
+        <div class="gallery-item">
+          <img src="./Overlay+Shadow (5).png" alt="" />
+        </div>
+        <div class="gallery-item">
+          <img src="./Overlay+Shadow (6).png" alt="" />
+        </div>
+      </div>
+    </section>
+    <section class="reservation">
+      <h2>Đặt Bàn Ngay Hôm Nay</h2>
+      <form class="reservation-form">
+        <input type="text" placeholder="Họ và tên" />
+        <input type="tel" placeholder="Số điện thoại" />
+        <input type="email" placeholder="Email" />
+        <input type="date" />
+        <input type="time" />
+        <input type="number" placeholder="Số khách" />
+        <button type="submit">Xác Nhận Đặt Bàn</button>
+      </form>
+    </section>
+    <footer class="footer">
+      © 2025 La Belle Époque Fine Dining. All rights reserved.
+    </footer>
+  </body>
+</html>

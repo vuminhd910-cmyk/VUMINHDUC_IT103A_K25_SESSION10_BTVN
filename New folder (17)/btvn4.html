@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Food Menu</title>
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+
+      body {
+        background-color: #f4f4f4;
+        font-family: serif;
+      }
+
+      .menu-container {
+        max-width: 900px;
+        margin: 50px auto;
+        padding: 30px;
+        background-color: #fff;
+        border-radius: 10px;
+
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+        flex-wrap: wrap;
+      }
+
+      .food-card {
+        background-color: #fff;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+        text-align: center;
+      }
+
+      .food-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+
+      .food-card p {
+        padding: 12px;
+        font-weight: bold;
+        font-size: 14px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="menu-container">
+      <div class="food-card">
+        <img
+          src="https://images.unsplash.com/photo-1521305916504-4a1121188589"
+          alt="Macaroons"
+        />
+        <p>Macaroons</p>
+      </div>
+
+      <div class="food-card">
+        <img
+          src="https://images.unsplash.com/photo-1550547660-d9450f859349"
+          alt="Hamburger"
+        />
+        <p>Hamburger and Fries</p>
+      </div>
+
+      <div class="food-card">
+        <img
+          src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c"
+          alt="Avocado Toast"
+        />
+        <p>Basil Leaves and Avocado on Sliced Bread</p>
+      </div>
+
+      <div class="food-card">
+        <img
+          src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092"
+          alt="Grilled Meat"
+        />
+        <p>Grilled Meat</p>
+      </div>
+
+      <div class="food-card">
+        <img
+          src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2"
+          alt="Fish"
+        />
+        <p>Fish</p>
+      </div>
+
+      <div class="food-card">
+        <img
+          src="https://images.unsplash.com/photo-1604908177225-6a6f6a24d902"
+          alt="Steak"
+        />
+        <p>Steak</p>
+      </div>
+    </div>
+  </body>
+</html>
